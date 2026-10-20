@@ -1,0 +1,8 @@
+target/
+__pycache__/
+*.pyc
+rcpio
+*.img
+*.cpio
+*.iso
+test_*.py
